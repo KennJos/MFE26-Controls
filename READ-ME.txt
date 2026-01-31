@@ -1,0 +1,18 @@
+As of Feb 1 2025:
+
+01 Vehicle Model
+	includes the nonlinear vehicle model for straight lines and cornering
+	with a script to linearize models and extract ABCD state space representations
+	
+
+02 Controls Model
+	includes the full control loop which calls the nonlinear vehicle model and the controller
+	currently calls Sub_ControllerGS_Simp which is a simplified controller that has gain scheduling
+
+
+03 Signal Processing
+	EKF for Vx, Vy, Fz
+
+
+04 Validation
+	where dima does his magic
